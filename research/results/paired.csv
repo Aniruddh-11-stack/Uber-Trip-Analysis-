@@ -1,0 +1,73 @@
+dataset,model,versus,zones,change_pct,ci_low,ci_high
+uber2014,LightGBM,"CQR, per zone",all,6.15228,5.75164,6.77347
+uber2014,LightGBM,"CQR, per zone",quiet (<2/h),13.46067,12.62689,14.81906
+uber2014,LightGBM,"CQR, per zone",busy (>=2/h),0.14314,-0.01903,0.29157
+uber2014,LightGBM,"ACI, per zone",all,6.32989,5.95749,6.95869
+uber2014,LightGBM,"ACI, per zone",quiet (<2/h),13.77295,13.00041,15.10364
+uber2014,LightGBM,"ACI, per zone",busy (>=2/h),0.222,0.04022,0.41313
+uber2014,LightGBM,CONTINA,all,5.59829,5.28713,6.21803
+uber2014,LightGBM,CONTINA,quiet (<2/h),13.21113,12.56192,14.43185
+uber2014,LightGBM,CONTINA,busy (>=2/h),-0.62676,-0.76529,-0.42026
+uber2014,LightGBM,"Tracker, no pooling",all,5.77278,5.48839,6.20316
+uber2014,LightGBM,"Tracker, no pooling",quiet (<2/h),13.19677,12.6102,14.16297
+uber2014,LightGBM,"Tracker, no pooling",busy (>=2/h),-0.31751,-0.51822,-0.2069
+uber2014,LightGBM,"SPACT, uniform pooling",all,0.09425,-0.06487,0.27558
+uber2014,LightGBM,"SPACT, uniform pooling",quiet (<2/h),0.30886,-0.03611,0.66081
+uber2014,LightGBM,"SPACT, uniform pooling",busy (>=2/h),-0.10486,-0.19851,-0.00841
+uber2014,LightGBM,"SPACT, random map",all,-0.0028,-0.17508,0.26675
+uber2014,LightGBM,"SPACT, random map",quiet (<2/h),0.19497,-0.12592,0.76022
+uber2014,LightGBM,"SPACT, random map",busy (>=2/h),-0.18633,-0.37211,-0.06233
+uber2014,GraphNet,"CQR, per zone",all,-5.08481,-6.2008,-3.46273
+uber2014,GraphNet,"CQR, per zone",quiet (<2/h),-9.97535,-12.13012,-6.81979
+uber2014,GraphNet,"CQR, per zone",busy (>=2/h),0.27918,0.0316,0.51845
+uber2014,GraphNet,"ACI, per zone",all,-0.14574,-0.79501,0.71055
+uber2014,GraphNet,"ACI, per zone",quiet (<2/h),-0.82873,-2.3588,1.19438
+uber2014,GraphNet,"ACI, per zone",busy (>=2/h),0.53601,0.05879,0.8897
+uber2014,GraphNet,CONTINA,all,-2.56361,-4.12782,-0.57039
+uber2014,GraphNet,CONTINA,quiet (<2/h),-5.28762,-8.29131,-1.41872
+uber2014,GraphNet,CONTINA,busy (>=2/h),0.27615,0.13424,0.41878
+uber2014,GraphNet,"Tracker, no pooling",all,0.80139,-0.25646,2.01192
+uber2014,GraphNet,"Tracker, no pooling",quiet (<2/h),0.84588,-1.26823,3.298
+uber2014,GraphNet,"Tracker, no pooling",busy (>=2/h),0.75763,0.25922,1.17791
+uber2014,GraphNet,"SPACT, uniform pooling",all,-0.19878,-0.3344,-0.0399
+uber2014,GraphNet,"SPACT, uniform pooling",quiet (<2/h),-0.29687,-0.54964,0.00153
+uber2014,GraphNet,"SPACT, uniform pooling",busy (>=2/h),-0.102,-0.15212,-0.0514
+uber2014,GraphNet,"SPACT, random map",all,0.99791,-0.04746,2.12109
+uber2014,GraphNet,"SPACT, random map",quiet (<2/h),0.96759,-1.09523,3.23063
+uber2014,GraphNet,"SPACT, random map",busy (>=2/h),1.02779,0.63837,1.41959
+uber2015,LightGBM,"CQR, per zone",all,-0.10526,-0.51751,0.27604
+uber2015,LightGBM,"CQR, per zone",quiet (<2/h),-0.34112,-1.41422,0.65107
+uber2015,LightGBM,"CQR, per zone",busy (>=2/h),0.03343,-0.01714,0.0862
+uber2015,LightGBM,"ACI, per zone",all,1.29609,0.99554,1.59406
+uber2015,LightGBM,"ACI, per zone",quiet (<2/h),3.43751,2.48561,4.33602
+uber2015,LightGBM,"ACI, per zone",busy (>=2/h),0.0823,-0.06025,0.25925
+uber2015,LightGBM,CONTINA,all,0.4721,0.06183,0.83726
+uber2015,LightGBM,CONTINA,quiet (<2/h),1.99384,0.89175,2.98113
+uber2015,LightGBM,CONTINA,busy (>=2/h),-0.39845,-0.57788,-0.22215
+uber2015,LightGBM,"Tracker, no pooling",all,1.08108,0.9147,1.32024
+uber2015,LightGBM,"Tracker, no pooling",quiet (<2/h),2.96085,2.38602,3.7479
+uber2015,LightGBM,"Tracker, no pooling",busy (>=2/h),0.01143,-0.15317,0.19978
+uber2015,LightGBM,"SPACT, uniform pooling",all,0.02164,-0.08036,0.13298
+uber2015,LightGBM,"SPACT, uniform pooling",quiet (<2/h),0.18852,-0.09603,0.4872
+uber2015,LightGBM,"SPACT, uniform pooling",busy (>=2/h),-0.07586,-0.10762,-0.04507
+uber2015,LightGBM,"SPACT, random map",all,-0.07393,-0.23869,0.11345
+uber2015,LightGBM,"SPACT, random map",quiet (<2/h),-0.04981,-0.52478,0.47402
+uber2015,LightGBM,"SPACT, random map",busy (>=2/h),-0.08805,-0.13331,-0.05012
+uber2015,GraphNet,"CQR, per zone",all,-1.9168,-2.45497,-1.32554
+uber2015,GraphNet,"CQR, per zone",quiet (<2/h),-4.26102,-5.51388,-2.88586
+uber2015,GraphNet,"CQR, per zone",busy (>=2/h),-0.42685,-0.55957,-0.30308
+uber2015,GraphNet,"ACI, per zone",all,1.12484,0.91292,1.34884
+uber2015,GraphNet,"ACI, per zone",quiet (<2/h),2.20687,1.65842,2.82157
+uber2015,GraphNet,"ACI, per zone",busy (>=2/h),0.4748,0.32687,0.69175
+uber2015,GraphNet,CONTINA,all,-0.04782,-0.33113,0.24603
+uber2015,GraphNet,CONTINA,quiet (<2/h),-0.08526,-0.67381,0.56626
+uber2015,GraphNet,CONTINA,busy (>=2/h),-0.02493,-0.26997,0.21872
+uber2015,GraphNet,"Tracker, no pooling",all,1.95978,1.59197,2.50883
+uber2015,GraphNet,"Tracker, no pooling",quiet (<2/h),5.16681,4.28703,6.4211
+uber2015,GraphNet,"Tracker, no pooling",busy (>=2/h),0.09446,-0.1064,0.39631
+uber2015,GraphNet,"SPACT, uniform pooling",all,-0.03983,-0.07998,0.00644
+uber2015,GraphNet,"SPACT, uniform pooling",quiet (<2/h),-0.08725,-0.18657,0.0278
+uber2015,GraphNet,"SPACT, uniform pooling",busy (>=2/h),-0.01084,-0.0401,0.0245
+uber2015,GraphNet,"SPACT, random map",all,-0.37675,-0.49085,-0.18944
+uber2015,GraphNet,"SPACT, random map",quiet (<2/h),-0.721,-1.0167,-0.24436
+uber2015,GraphNet,"SPACT, random map",busy (>=2/h),-0.16519,-0.20099,-0.11176

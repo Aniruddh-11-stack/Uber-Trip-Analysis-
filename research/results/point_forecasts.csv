@@ -1,0 +1,5 @@
+dataset,model,MAE,seasonal_naive_MAE,city_bias
+uber2014,LightGBM,1.57923,2.19025,-0.04159
+uber2014,GraphNet,1.54697,2.19025,-0.07578
+uber2015,LightGBM,3.00978,4.32792,-0.02926
+uber2015,GraphNet,3.04842,4.32792,-0.00964
