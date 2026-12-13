@@ -1,0 +1,193 @@
+fold,status,model,method,variant,zones,change_pct,ci_low,ci_high
+Jul 2014,confirmatory,LightGBM,ACI,integer-aware,quiet,-5.62061,-7.29204,-4.25649
+Jul 2014,confirmatory,LightGBM,ACI,integer-aware,busy,-0.2657,-1.14256,0.37089
+Jul 2014,confirmatory,LightGBM,ACI,integer-aware,all,-2.72358,-3.57008,-2.0432
+Jul 2014,confirmatory,LightGBM,ACI,fill only,quiet,0.0,0.0,0.0
+Jul 2014,confirmatory,LightGBM,ACI,fill only,busy,0.0,0.0,0.0
+Jul 2014,confirmatory,LightGBM,ACI,fill only,all,0.0,0.0,0.0
+Jul 2014,confirmatory,LightGBM,CONTINA,integer-aware,quiet,-5.0341,-6.55538,-3.74371
+Jul 2014,confirmatory,LightGBM,CONTINA,integer-aware,busy,0.22078,-0.12695,0.49865
+Jul 2014,confirmatory,LightGBM,CONTINA,integer-aware,all,-2.18901,-2.98304,-1.53257
+Jul 2014,confirmatory,LightGBM,CONTINA,fill only,quiet,0.0,0.0,0.0
+Jul 2014,confirmatory,LightGBM,CONTINA,fill only,busy,0.0,0.0,0.0
+Jul 2014,confirmatory,LightGBM,CONTINA,fill only,all,0.0,0.0,0.0
+Jul 2014,confirmatory,LightGBM,CONTINA (published rate),integer-aware,quiet,-5.50893,-6.90782,-4.1658
+Jul 2014,confirmatory,LightGBM,CONTINA (published rate),integer-aware,busy,-0.02093,-0.05964,0.01887
+Jul 2014,confirmatory,LightGBM,CONTINA (published rate),integer-aware,all,-2.57026,-3.22525,-1.94481
+Jul 2014,confirmatory,LightGBM,CONTINA (published rate),fill only,quiet,0.91204,0.5996,1.22609
+Jul 2014,confirmatory,LightGBM,CONTINA (published rate),fill only,busy,0.0,0.0,0.0
+Jul 2014,confirmatory,LightGBM,CONTINA (published rate),fill only,all,0.42367,0.27853,0.56955
+Jul 2014,confirmatory,LightGBM,Tracker,integer-aware,quiet,-1.7186,-2.8986,-0.82761
+Jul 2014,confirmatory,LightGBM,Tracker,integer-aware,busy,-0.00334,-0.02916,0.0184
+Jul 2014,confirmatory,LightGBM,Tracker,integer-aware,all,-0.76219,-1.28268,-0.37282
+Jul 2014,confirmatory,LightGBM,Tracker,fill only,quiet,2.53128,1.75702,3.06513
+Jul 2014,confirmatory,LightGBM,Tracker,fill only,busy,0.0,0.0,0.0
+Jul 2014,confirmatory,LightGBM,Tracker,fill only,all,1.11986,0.77732,1.35604
+Jul 2014,confirmatory,GraphNet,ACI,integer-aware,quiet,-9.17009,-10.75176,-7.83576
+Jul 2014,confirmatory,GraphNet,ACI,integer-aware,busy,0.73735,0.32938,1.14999
+Jul 2014,confirmatory,GraphNet,ACI,integer-aware,all,-4.16545,-4.94048,-3.51876
+Jul 2014,confirmatory,GraphNet,ACI,fill only,quiet,0.55808,0.4086,0.701
+Jul 2014,confirmatory,GraphNet,ACI,fill only,busy,0.0,0.0,0.0
+Jul 2014,confirmatory,GraphNet,ACI,fill only,all,0.27617,0.2022,0.3469
+Jul 2014,confirmatory,GraphNet,CONTINA,integer-aware,quiet,-8.33962,-9.71726,-6.99634
+Jul 2014,confirmatory,GraphNet,CONTINA,integer-aware,busy,0.28035,0.07038,0.47313
+Jul 2014,confirmatory,GraphNet,CONTINA,integer-aware,all,-4.01282,-4.73579,-3.28758
+Jul 2014,confirmatory,GraphNet,CONTINA,fill only,quiet,3.0762,2.76448,3.49202
+Jul 2014,confirmatory,GraphNet,CONTINA,fill only,busy,0.0,0.0,0.0
+Jul 2014,confirmatory,GraphNet,CONTINA,fill only,all,1.5321,1.37685,1.7392
+Jul 2014,confirmatory,GraphNet,CONTINA (published rate),integer-aware,quiet,-6.45732,-7.16934,-5.60733
+Jul 2014,confirmatory,GraphNet,CONTINA (published rate),integer-aware,busy,0.01359,-0.01947,0.04777
+Jul 2014,confirmatory,GraphNet,CONTINA (published rate),integer-aware,all,-3.17204,-3.52313,-2.74508
+Jul 2014,confirmatory,GraphNet,CONTINA (published rate),fill only,quiet,5.97678,4.97263,6.99835
+Jul 2014,confirmatory,GraphNet,CONTINA (published rate),fill only,busy,0.00909,0.00052,0.01904
+Jul 2014,confirmatory,GraphNet,CONTINA (published rate),fill only,all,2.94699,2.45017,3.45023
+Jul 2014,confirmatory,GraphNet,Tracker,integer-aware,quiet,-1.55012,-2.27041,-0.98516
+Jul 2014,confirmatory,GraphNet,Tracker,integer-aware,busy,0.03571,-0.50547,0.71481
+Jul 2014,confirmatory,GraphNet,Tracker,integer-aware,all,-0.72712,-1.20452,-0.23867
+Jul 2014,confirmatory,GraphNet,Tracker,fill only,quiet,6.54582,5.7954,7.13209
+Jul 2014,confirmatory,GraphNet,Tracker,fill only,busy,0.0,0.0,0.0
+Jul 2014,confirmatory,GraphNet,Tracker,fill only,all,3.14876,2.78778,3.43078
+Mar 2015,confirmatory,LightGBM,ACI,integer-aware,quiet,-0.32567,-0.46573,-0.17957
+Mar 2015,confirmatory,LightGBM,ACI,integer-aware,busy,0.0,0.0,0.0
+Mar 2015,confirmatory,LightGBM,ACI,integer-aware,all,-0.11863,-0.16965,-0.06541
+Mar 2015,confirmatory,LightGBM,ACI,fill only,quiet,0.02163,0.00518,0.03987
+Mar 2015,confirmatory,LightGBM,ACI,fill only,busy,0.0,0.0,0.0
+Mar 2015,confirmatory,LightGBM,ACI,fill only,all,0.00788,0.00189,0.01452
+Mar 2015,confirmatory,LightGBM,CONTINA,integer-aware,quiet,-0.80939,-1.12891,-0.55295
+Mar 2015,confirmatory,LightGBM,CONTINA,integer-aware,busy,0.00064,0.00011,0.00118
+Mar 2015,confirmatory,LightGBM,CONTINA,integer-aware,all,-0.29779,-0.41552,-0.20345
+Mar 2015,confirmatory,LightGBM,CONTINA,fill only,quiet,0.01481,0.00403,0.03053
+Mar 2015,confirmatory,LightGBM,CONTINA,fill only,busy,0.0,0.0,0.0
+Mar 2015,confirmatory,LightGBM,CONTINA,fill only,all,0.00546,0.00148,0.01125
+Mar 2015,confirmatory,LightGBM,CONTINA (published rate),integer-aware,quiet,-0.90086,-1.23083,-0.63205
+Mar 2015,confirmatory,LightGBM,CONTINA (published rate),integer-aware,busy,-0.00699,-0.02287,0.00881
+Mar 2015,confirmatory,LightGBM,CONTINA (published rate),integer-aware,all,-0.33641,-0.46474,-0.23042
+Mar 2015,confirmatory,LightGBM,CONTINA (published rate),fill only,quiet,0.05165,0.02319,0.08401
+Mar 2015,confirmatory,LightGBM,CONTINA (published rate),fill only,busy,0.0,0.0,0.0
+Mar 2015,confirmatory,LightGBM,CONTINA (published rate),fill only,all,0.01904,0.00854,0.03096
+Mar 2015,confirmatory,LightGBM,Tracker,integer-aware,quiet,-0.63228,-0.95949,-0.28192
+Mar 2015,confirmatory,LightGBM,Tracker,integer-aware,busy,-0.00377,-0.01508,0.00462
+Mar 2015,confirmatory,LightGBM,Tracker,integer-aware,all,-0.2325,-0.35057,-0.10607
+Mar 2015,confirmatory,LightGBM,Tracker,fill only,quiet,0.85073,0.65344,1.09247
+Mar 2015,confirmatory,LightGBM,Tracker,fill only,busy,0.0,0.0,0.0
+Mar 2015,confirmatory,LightGBM,Tracker,fill only,all,0.3096,0.2378,0.39757
+Mar 2015,confirmatory,GraphNet,ACI,integer-aware,quiet,-1.03908,-1.50071,-0.68639
+Mar 2015,confirmatory,GraphNet,ACI,integer-aware,busy,0.20449,0.13292,0.30346
+Mar 2015,confirmatory,GraphNet,ACI,integer-aware,all,-0.24927,-0.43887,-0.08901
+Mar 2015,confirmatory,GraphNet,ACI,fill only,quiet,0.02676,0.00551,0.05161
+Mar 2015,confirmatory,GraphNet,ACI,fill only,busy,0.0,0.0,0.0
+Mar 2015,confirmatory,GraphNet,ACI,fill only,all,0.00976,0.00201,0.01883
+Mar 2015,confirmatory,GraphNet,CONTINA,integer-aware,quiet,-0.89003,-1.25965,-0.6361
+Mar 2015,confirmatory,GraphNet,CONTINA,integer-aware,busy,0.0,0.0,0.0
+Mar 2015,confirmatory,GraphNet,CONTINA,integer-aware,all,-0.3274,-0.46337,-0.23399
+Mar 2015,confirmatory,GraphNet,CONTINA,fill only,quiet,0.04058,0.01655,0.07009
+Mar 2015,confirmatory,GraphNet,CONTINA,fill only,busy,0.0,0.0,0.0
+Mar 2015,confirmatory,GraphNet,CONTINA,fill only,all,0.01493,0.00609,0.02578
+Mar 2015,confirmatory,GraphNet,CONTINA (published rate),integer-aware,quiet,-1.23169,-1.6759,-0.93825
+Mar 2015,confirmatory,GraphNet,CONTINA (published rate),integer-aware,busy,-0.00192,-0.01458,0.00957
+Mar 2015,confirmatory,GraphNet,CONTINA (published rate),integer-aware,all,-0.45771,-0.62162,-0.35175
+Mar 2015,confirmatory,GraphNet,CONTINA (published rate),fill only,quiet,0.45558,0.28293,0.63237
+Mar 2015,confirmatory,GraphNet,CONTINA (published rate),fill only,busy,0.0,0.0,0.0
+Mar 2015,confirmatory,GraphNet,CONTINA (published rate),fill only,all,0.16885,0.10487,0.23438
+Mar 2015,confirmatory,GraphNet,Tracker,integer-aware,quiet,-0.76236,-0.97926,-0.56814
+Mar 2015,confirmatory,GraphNet,Tracker,integer-aware,busy,0.0,0.0,0.0
+Mar 2015,confirmatory,GraphNet,Tracker,integer-aware,all,-0.28039,-0.36017,-0.20896
+Mar 2015,confirmatory,GraphNet,Tracker,fill only,quiet,-0.50914,-1.44747,0.31408
+Mar 2015,confirmatory,GraphNet,Tracker,fill only,busy,0.29344,0.17924,0.42695
+Mar 2015,confirmatory,GraphNet,Tracker,fill only,all,-0.00174,-0.30109,0.29995
+Sep 2014,exploratory,LightGBM,ACI,integer-aware,quiet,-1.03058,-1.72658,-0.5203
+Sep 2014,exploratory,LightGBM,ACI,integer-aware,busy,0.39916,0.19868,0.67
+Sep 2014,exploratory,LightGBM,ACI,integer-aware,all,-0.24527,-0.5908,0.09753
+Sep 2014,exploratory,LightGBM,ACI,fill only,quiet,0.0,0.0,0.0
+Sep 2014,exploratory,LightGBM,ACI,fill only,busy,0.0,0.0,0.0
+Sep 2014,exploratory,LightGBM,ACI,fill only,all,0.0,0.0,0.0
+Sep 2014,exploratory,LightGBM,CONTINA,integer-aware,quiet,-0.97792,-1.26969,-0.7029
+Sep 2014,exploratory,LightGBM,CONTINA,integer-aware,busy,-0.00145,-0.01428,0.00844
+Sep 2014,exploratory,LightGBM,CONTINA,integer-aware,all,-0.44072,-0.56994,-0.3179
+Sep 2014,exploratory,LightGBM,CONTINA,fill only,quiet,0.0,0.0,0.0
+Sep 2014,exploratory,LightGBM,CONTINA,fill only,busy,0.0,0.0,0.0
+Sep 2014,exploratory,LightGBM,CONTINA,fill only,all,0.0,0.0,0.0
+Sep 2014,exploratory,LightGBM,CONTINA (published rate),integer-aware,quiet,-2.93097,-3.91659,-1.96262
+Sep 2014,exploratory,LightGBM,CONTINA (published rate),integer-aware,busy,-0.01534,-0.03878,0.00732
+Sep 2014,exploratory,LightGBM,CONTINA (published rate),integer-aware,all,-1.35793,-1.8148,-0.91241
+Sep 2014,exploratory,LightGBM,CONTINA (published rate),fill only,quiet,1.39725,0.75077,2.0959
+Sep 2014,exploratory,LightGBM,CONTINA (published rate),fill only,busy,0.0,0.0,0.0
+Sep 2014,exploratory,LightGBM,CONTINA (published rate),fill only,all,0.64341,0.34571,0.96512
+Sep 2014,exploratory,LightGBM,Tracker,integer-aware,quiet,-0.19734,-0.80208,0.14375
+Sep 2014,exploratory,LightGBM,Tracker,integer-aware,busy,-0.00106,-0.01987,0.01168
+Sep 2014,exploratory,LightGBM,Tracker,integer-aware,all,-0.08951,-0.36282,0.06132
+Sep 2014,exploratory,LightGBM,Tracker,fill only,quiet,1.17004,0.68811,1.45001
+Sep 2014,exploratory,LightGBM,Tracker,fill only,busy,0.00246,0.0,0.00738
+Sep 2014,exploratory,LightGBM,Tracker,fill only,all,0.52864,0.31082,0.65447
+Sep 2014,exploratory,GraphNet,ACI,integer-aware,quiet,-5.43488,-6.36598,-4.78216
+Sep 2014,exploratory,GraphNet,ACI,integer-aware,busy,0.0,0.0,0.0
+Sep 2014,exploratory,GraphNet,ACI,integer-aware,all,-2.71499,-3.18012,-2.38892
+Sep 2014,exploratory,GraphNet,ACI,fill only,quiet,1.69351,0.5473,2.4363
+Sep 2014,exploratory,GraphNet,ACI,fill only,busy,-0.45794,-0.75389,-0.24036
+Sep 2014,exploratory,GraphNet,ACI,fill only,all,0.61682,-0.03082,1.06979
+Sep 2014,exploratory,GraphNet,CONTINA,integer-aware,quiet,-5.82275,-6.80468,-4.99847
+Sep 2014,exploratory,GraphNet,CONTINA,integer-aware,busy,0.0,0.0,0.0
+Sep 2014,exploratory,GraphNet,CONTINA,integer-aware,all,-2.97194,-3.47312,-2.55123
+Sep 2014,exploratory,GraphNet,CONTINA,fill only,quiet,1.36204,1.09075,1.65727
+Sep 2014,exploratory,GraphNet,CONTINA,fill only,busy,0.0,0.0,0.0
+Sep 2014,exploratory,GraphNet,CONTINA,fill only,all,0.69519,0.55672,0.84588
+Sep 2014,exploratory,GraphNet,CONTINA (published rate),integer-aware,quiet,-5.87342,-6.57989,-5.01754
+Sep 2014,exploratory,GraphNet,CONTINA (published rate),integer-aware,busy,0.00358,-0.01165,0.01868
+Sep 2014,exploratory,GraphNet,CONTINA (published rate),integer-aware,all,-2.96865,-3.3271,-2.53074
+Sep 2014,exploratory,GraphNet,CONTINA (published rate),fill only,quiet,2.70225,1.97565,3.22226
+Sep 2014,exploratory,GraphNet,CONTINA (published rate),fill only,busy,0.0,0.0,0.0
+Sep 2014,exploratory,GraphNet,CONTINA (published rate),fill only,all,1.36663,0.99916,1.62962
+Sep 2014,exploratory,GraphNet,Tracker,integer-aware,quiet,-3.0638,-3.83217,-2.42672
+Sep 2014,exploratory,GraphNet,Tracker,integer-aware,busy,-0.19701,-0.38951,-0.04015
+Sep 2014,exploratory,GraphNet,Tracker,integer-aware,all,-1.61869,-2.06948,-1.2435
+Sep 2014,exploratory,GraphNet,Tracker,fill only,quiet,3.87653,3.40945,4.33146
+Sep 2014,exploratory,GraphNet,Tracker,fill only,busy,0.0,0.0,0.0
+Sep 2014,exploratory,GraphNet,Tracker,fill only,all,1.92243,1.6908,2.14803
+May-Jun 2015,exploratory,LightGBM,ACI,integer-aware,quiet,-1.61203,-2.00542,-1.3111
+May-Jun 2015,exploratory,LightGBM,ACI,integer-aware,busy,0.20068,0.14013,0.27529
+May-Jun 2015,exploratory,LightGBM,ACI,integer-aware,all,-0.45509,-0.60408,-0.31509
+May-Jun 2015,exploratory,LightGBM,ACI,fill only,quiet,-0.00044,-0.00133,0.0
+May-Jun 2015,exploratory,LightGBM,ACI,fill only,busy,0.0,0.0,0.0
+May-Jun 2015,exploratory,LightGBM,ACI,fill only,all,-0.00016,-0.00048,0.0
+May-Jun 2015,exploratory,LightGBM,CONTINA,integer-aware,quiet,-1.65751,-2.05051,-1.37413
+May-Jun 2015,exploratory,LightGBM,CONTINA,integer-aware,busy,4e-05,0.0,0.00013
+May-Jun 2015,exploratory,LightGBM,CONTINA,integer-aware,all,-0.60314,-0.74618,-0.50001
+May-Jun 2015,exploratory,LightGBM,CONTINA,fill only,quiet,0.0,0.0,0.0
+May-Jun 2015,exploratory,LightGBM,CONTINA,fill only,busy,0.0,0.0,0.0
+May-Jun 2015,exploratory,LightGBM,CONTINA,fill only,all,0.0,0.0,0.0
+May-Jun 2015,exploratory,LightGBM,CONTINA (published rate),integer-aware,quiet,-1.42048,-1.70813,-1.18397
+May-Jun 2015,exploratory,LightGBM,CONTINA (published rate),integer-aware,busy,-0.00511,-0.01398,0.0029
+May-Jun 2015,exploratory,LightGBM,CONTINA (published rate),integer-aware,all,-0.5205,-0.62379,-0.43645
+May-Jun 2015,exploratory,LightGBM,CONTINA (published rate),fill only,quiet,0.06485,0.03612,0.09322
+May-Jun 2015,exploratory,LightGBM,CONTINA (published rate),fill only,busy,0.0,0.0,0.0
+May-Jun 2015,exploratory,LightGBM,CONTINA (published rate),fill only,all,0.02362,0.01315,0.03394
+May-Jun 2015,exploratory,LightGBM,Tracker,integer-aware,quiet,-1.10184,-1.37334,-0.87595
+May-Jun 2015,exploratory,LightGBM,Tracker,integer-aware,busy,0.00037,-0.00342,0.00375
+May-Jun 2015,exploratory,LightGBM,Tracker,integer-aware,all,-0.39936,-0.49817,-0.31761
+May-Jun 2015,exploratory,LightGBM,Tracker,fill only,quiet,0.15348,0.06505,0.20584
+May-Jun 2015,exploratory,LightGBM,Tracker,fill only,busy,0.0,0.0,0.0
+May-Jun 2015,exploratory,LightGBM,Tracker,fill only,all,0.05566,0.02359,0.07465
+May-Jun 2015,exploratory,GraphNet,ACI,integer-aware,quiet,-1.97423,-2.32693,-1.64512
+May-Jun 2015,exploratory,GraphNet,ACI,integer-aware,busy,0.17082,0.07906,0.25153
+May-Jun 2015,exploratory,GraphNet,ACI,integer-aware,all,-0.63421,-0.79367,-0.49629
+May-Jun 2015,exploratory,GraphNet,ACI,fill only,quiet,0.11895,0.06583,0.19195
+May-Jun 2015,exploratory,GraphNet,ACI,fill only,busy,0.0,0.0,0.0
+May-Jun 2015,exploratory,GraphNet,ACI,fill only,all,0.04464,0.02471,0.07204
+May-Jun 2015,exploratory,GraphNet,CONTINA,integer-aware,quiet,-2.09745,-2.50521,-1.75433
+May-Jun 2015,exploratory,GraphNet,CONTINA,integer-aware,busy,0.0,0.0,0.0
+May-Jun 2015,exploratory,GraphNet,CONTINA,integer-aware,all,-0.79588,-0.95061,-0.66568
+May-Jun 2015,exploratory,GraphNet,CONTINA,fill only,quiet,0.24395,0.14233,0.38845
+May-Jun 2015,exploratory,GraphNet,CONTINA,fill only,busy,0.0,0.0,0.0
+May-Jun 2015,exploratory,GraphNet,CONTINA,fill only,all,0.09257,0.05401,0.1474
+May-Jun 2015,exploratory,GraphNet,CONTINA (published rate),integer-aware,quiet,-2.20374,-2.57796,-1.86548
+May-Jun 2015,exploratory,GraphNet,CONTINA (published rate),integer-aware,busy,-0.00184,-0.0088,0.00398
+May-Jun 2015,exploratory,GraphNet,CONTINA (published rate),integer-aware,all,-0.83916,-0.98224,-0.71277
+May-Jun 2015,exploratory,GraphNet,CONTINA (published rate),fill only,quiet,0.74087,0.5317,0.98937
+May-Jun 2015,exploratory,GraphNet,CONTINA (published rate),fill only,busy,0.0,0.0,0.0
+May-Jun 2015,exploratory,GraphNet,CONTINA (published rate),fill only,all,0.28173,0.20219,0.37623
+May-Jun 2015,exploratory,GraphNet,Tracker,integer-aware,quiet,-1.39916,-1.74653,-1.12726
+May-Jun 2015,exploratory,GraphNet,Tracker,integer-aware,busy,0.00068,-0.00509,0.00553
+May-Jun 2015,exploratory,GraphNet,Tracker,integer-aware,all,-0.5141,-0.64271,-0.41402
+May-Jun 2015,exploratory,GraphNet,Tracker,fill only,quiet,0.24116,0.1533,0.29026
+May-Jun 2015,exploratory,GraphNet,Tracker,fill only,busy,0.0,0.0,0.0
+May-Jun 2015,exploratory,GraphNet,Tracker,fill only,all,0.08868,0.05638,0.10674

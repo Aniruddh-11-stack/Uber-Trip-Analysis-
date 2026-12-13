@@ -1,161 +1,130 @@
-# 🚗 Uber Trip Analysis — NYC
+# Uber Trip Analysis: New York City
 
-> An end-to-end data science and Generative AI project analyzing Uber pickup patterns across New York City — featuring a premium Uber-style interactive dashboard, an AI agent, LSTM demand forecasting, and GenAI-powered insights.
+18.7 million real Uber pickups (April to September 2014, January to June 2015), an interactive
+dashboard, next-hour demand forecasts for every taxi zone, and a study of why demand ranges fail
+in quiet neighbourhoods.
 
----
+![Demand page: pickups by zone, hour, weekday, day and dispatch base](docs/dashboard_demand.png)
 
-## 🖥️ Dashboard Preview
+**Contents:** [Run it](#run-the-dashboard) · [Dashboard tour](#dashboard-tour) · [The data](#the-data) ·
+[Exploring the data](#exploring-the-data) · [Research](#the-research-in-brief) · [Files](#files)
 
-![Uber Dashboard Preview](uber_dashboard_preview.png)
+## Run the dashboard
 
-> Black background · Uber green accents · Interactive NYC heatmap · AI analyst chat
-
----
-
-## 🤖 Example AI Prompts
-
-Try asking the AI Analyst:
-- "Which area of New York City gets the most number of Uber trips?"
-- "What is the peak hour for Uber pickups in NYC?"
-- "Compare the volume of Midtown Manhattan vs. Financial District."
-- "What are the top 5 busiest neighborhoods?"
-- "How does trip demand change during rush hour?"
-
----
-
-Run `streamlit run app.py` to launch the live dashboard.
-
----
-
-## 📁 Repository Structure
-
-```
-Uber-Trip-Analysis/
-│
-├── Uber_Trip_Analysis.ipynb   # 10-section analysis notebook
-├── app.py                      # Uber-style Streamlit dashboard
-├── requirements.txt            # All dependencies
-├── .env.example                # API key template
-└── README.md
-```
-
----
-
-## 📓 Notebook — 10 Sections
-
-| # | Section | What It Does |
-|---|---------|-------------|
-| 1 | **Imports & Setup** | Load all libraries |
-| 2 | **Data Loading & Feature Engineering** | Parse timestamps, extract hour/weekday/month |
-| 3 | **Exploratory Data Analysis** | Trips by hour, weekday, base; demand heatmap |
-| 4 | **🗺️ NYC Zone Analysis** | GeoPandas + folium choropleth — which NYC neighborhood gets the most Uber trips? |
-| 5 | **Rush Hour Classifier** | Random Forest — predict if a trip is during rush hour |
-| 6 | **PCA Visualization** | Dimensionality reduction on trip features |
-| 7 | **LSTM Demand Forecasting** | Keras LSTM predicts next-hour trip demand |
-| 8 | **🤖 LangChain ReAct Agent** | NL querying of the dataset ("Which zone is busiest at 6PM?") |
-| 9 | **🧠 GenAI Insight Summarizer** | Gemini/GPT-4 auto-generates an executive analyst report |
-| 10 | **Streamlit Dashboard** | Launch the full Uber-style interactive app |
-
----
-
-## 🖥️ Dashboard Pages
-
-| Page | Features |
-|------|---------|
-| **🏠 Home** | KPI cards (Total Trips, Peak Hour, #1 Zone, Busiest Base) · NYC live heatmap · AI chat |
-| **🗺️ Zone Analysis** | Interactive choropleth map · Time-of-day filter · Top neighborhoods ranking |
-| **📊 EDA Dashboard** | Hourly/weekly charts · Demand heatmap · Base share |
-| **🤖 AI Analyst** | Full LangChain-powered chat — ask questions in plain English |
-| **🔮 Demand Forecast** | LSTM actual vs predicted curve · MAE, RMSE, Accuracy metrics |
-
----
-
-## 🗃️ Dataset
-
-**Uber Pickups in New York City** — FiveThirtyEight  
-Columns: `Date/Time`, `Lat`, `Lon`, `Base`
-
-Download: [Kaggle](https://www.kaggle.com/datasets/fivethirtyeight/uber-pickups-in-new-york-city)
-
-Place CSVs in the project root:
-```
-uber-raw-data-apr14.csv
-uber-raw-data-may14.csv
-uber-raw-data-jun14.csv
-```
-
-> The app runs with **sample synthetic data** if no CSV is present — perfect for demos.
-
----
-
-## 🛠️ Setup
-
-### 1. Clone
-```bash
-git clone https://github.com/Aniruddh-11-stack/Uber-Trip-Analysis-.git
-cd Uber-Trip-Analysis-
-```
-
-### 2. Virtual Environment
 ```bash
 python -m venv venv
-# Windows
-venv\Scripts\activate
-# macOS/Linux
-source venv/bin/activate
-```
-
-### 3. Install Dependencies
-```bash
-pip install -r requirements.txt
-```
-
-### 4. API Keys (for LangChain + GenAI sections)
-```bash
-cp .env.example .env
-```
-Edit `.env`:
-```env
-OPENAI_API_KEY=your_openai_key
-GOOGLE_API_KEY=your_gemini_key
-```
-
-### 5. Run the Dashboard
-```bash
+venv\Scripts\activate          # macOS/Linux: source venv/bin/activate
+pip install -r requirements.txt   # research code and notebook: requirements-research.txt
 streamlit run app.py
 ```
 
-### 6. Open the Notebook
-```bash
-jupyter notebook Uber_Trip_Analysis.ipynb
+No download needed: hourly counts for all 263 zones are included.
+
+## Dashboard tour
+
+**Demand** (shown above). Filter by period, weekdays or weekends, and hours of the day. The map
+shades each taxi zone by pickups per hour.
+
+**Forecast.** Pick any zone and week to compare the next-hour forecast with what happened. The shaded
+band is the 90% range, and red diamonds mark hours that fell outside it.
+
+![Forecast page: actual pickups, forecast and 90% range for Midtown Center](docs/dashboard_forecast.png)
+
+**Research.** The problem found in quiet neighbourhoods, the fix, the test results and what did not work.
+
+![Research page: effect of the fix in two held-out months](docs/dashboard_research.png)
+
+**Ask.** Plain-English questions answered with facts computed from the data. A Gemini key is optional.
+
+![Ask page: a question about boroughs and its answer](docs/dashboard_ask.png)
+
+## The data
+
+Each raw record is one pickup: a time, a place and the dispatch base that sent the car. For analysis,
+pickups are counted per hour in each of New York's 263 taxi zones.
+
+| | April to September 2014 | January to June 2015 |
+|---|---|---|
+| Pickups in the raw files | 4,534,327 | 14,270,479 |
+| Pickups used | 4,443,251 (98.0%) | 14,264,215 (99.96%) |
+| Location given as | latitude and longitude | taxi zone number |
+| Average pickups per day | 24,280 | 78,808 |
+| Zone-hours with no pickups | 58% | 32% |
+
+Unused pickups fell outside the taxi zones or had an unknown zone. There are no fares, destinations,
+drop-offs or rider details, so this data cannot answer questions about price or trip length. It also
+has a gap from October to December 2014.
+
+## Exploring the data
+
+### Uber was growing fast
+
+![Pickups per day in both periods](docs/eda_growth.png)
+
+Average daily pickups rose 81% from April to September 2014 (18,483 to 33,538) and 49% from January to
+June 2015 (63,002 to 93,847). A model trained on old months therefore tends to guess too low. The
+sharpest drop is the blizzard of 27 January 2015: no pickups at all were recorded from 11 pm on the 26th until 8 am.
+
+### Weekdays follow work, weekends follow nightlife
+
+![Average pickups by hour, weekdays against weekends](docs/eda_daily_rhythm.png)
+
+Weekdays have a morning peak (7 am in 2014, 8 am in 2015) and a larger evening one (5 pm, then 7 pm).
+Weekends have no morning peak and stay busy past midnight: in 2015, midnight was the busiest weekend hour.
+
+### The busiest time of the week moved
+
+![Average pickups by weekday and hour](docs/eda_weekly_heatmap.png)
+
+In 2014 the busiest hour of the week was Thursday at 5 pm. By 2015 it was Saturday at 11 pm, and
+Saturday had gone from a middling day to the busiest.
+
+### Demand is concentrated in Manhattan, a little less each year
+
+![Share of pickups by borough](docs/eda_boroughs.png)
+
+Manhattan's share fell from 77.5% to 72.7% as Brooklyn, Queens and the Bronx grew. Half of the 2014
+pickups came from about 20 zones. JFK and LaGuardia airports each account for about 2%. The chart leaves out
+Newark Airport, which had 0.7% in 2014.
+
+### Most zones are quiet
+
+![Number of zones by average pickups per hour](docs/eda_quiet_zones.png)
+
+Orange bars are zones averaging under 2 pickups an hour: 181 of 263 in 2014 and 124 in 2015. They hold
+only 5.5% and 2.7% of pickups, so overall averages hide them. They are the subject of the research below.
+
+The two periods use different location formats, and 2015 includes more dispatch bases (eight against
+five), so treat comparisons between years as approximate.
+
+## The research in brief
+
+Recent work on demand ranges deletes regions averaging under 2 trips an hour. Here that is 181 of
+263 zones in 2014. Keeping them exposes a fault: adaptive methods shrink ranges in quiet zones until
+they are empty. Stopping at a single whole number improved the quiet-zone score in all 16 comparisons
+on two months held back for the test: by 2% to 9% in July 2014 and about 1% or less in March 2015.
+Details, proof and limitations: [research/README.md](research/README.md).
+
+Forecast error on months the models never trained on (mean absolute error, pickups per zone per hour):
+
+| Test period | Same hour last week | LightGBM | Graph network |
+|---|---|---|---|
+| September 2014 | 2.19 | 1.58 | 1.55 |
+| May and June 2015 | 4.33 | 3.01 | 3.05 |
+
+## Files
+
+```
+app.py                     dashboard
+research/                  data pipeline, EDA charts, forecasters, interval methods, results, tests
+docs/                      images used in this page
+Uber_Trip_Analysis.ipynb   original walkthrough notebook (runs on synthetic sample data)
 ```
 
----
+The notebook's numbers come from randomly generated trips, so treat it as a tutorial, not as findings.
+Rebuild the charts above with `python -m research.eda`.
 
-## 🔑 API Keys Required
+## Data source
 
-| Service | Used In | Where to Get |
-|---------|---------|-------------|
-| OpenAI | Section 8 (LangChain Agent) | [platform.openai.com](https://platform.openai.com/api-keys) |
-| Google Gemini | Section 9 (GenAI Summarizer) | [console.cloud.google.com](https://console.cloud.google.com) |
-
-> ⚠️ **Never hardcode API keys.** Always use `.env` and `python-dotenv`.
-
----
-
-## 🏆 Why This Project Stands Out
-
-| Dimension | Technology |
-|-----------|-----------|
-| **Geospatial Analysis** | GeoPandas, Folium choropleth — NYC neighborhood-level trip density |
-| **Classical ML** | scikit-learn Random Forest rush hour classifier |
-| **Deep Learning** | Keras LSTM time-series demand forecasting |
-| **AI Agents** | LangChain ReAct agent for natural language data querying |
-| **Generative AI** | LLM-powered executive summary auto-generation |
-| **Premium UI** | Uber-style dark dashboard (Streamlit + Plotly + Folium) |
-
----
-
-## 📄 License
-
-Open-source under the [MIT License](LICENSE).
+NYC Taxi & Limousine Commission trip records, obtained by
+[FiveThirtyEight](https://github.com/fivethirtyeight/uber-tlc-foil-response); zone map from the TLC.

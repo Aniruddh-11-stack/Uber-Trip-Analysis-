@@ -1,0 +1,19 @@
+{
+  "zones": 263,
+  "uber2014": {
+    "trips_in_file": 4534327,
+    "trips_used": 4443251,
+    "hours": 4392,
+    "zones_never_used": 4,
+    "zones_mean_below_2_per_hour": 181,
+    "share_zero_cells": 0.5826
+  },
+  "uber2015": {
+    "trips_in_file": 14270479,
+    "trips_used": 14264215,
+    "hours": 4344,
+    "zones_never_used": 3,
+    "zones_mean_below_2_per_hour": 124,
+    "share_zero_cells": 0.3191
+  }
+}

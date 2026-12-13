@@ -1,0 +1,11 @@
+.env
+venv/
+.venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+# raw trip files are large; see research/README.md for where to get them
+uber-raw-data-*.csv*
+taxi_zones.zip
+data/raw/
+research/cache/
